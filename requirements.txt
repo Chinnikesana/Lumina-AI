@@ -1,6 +1,6 @@
 # Core framework
 fastapi
-uvicorn[standard]
+uvicorn[standard]==0.55.0
 
 # Database & ORM
 sqlalchemy[asyncio]
